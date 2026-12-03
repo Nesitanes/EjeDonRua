@@ -308,7 +308,7 @@ footer {
     }
 }
 
-/* Carrusel de imágenes en productos */
+/* Carrusel de imágenes en actividades */
 .product-carousel {
     position: relative;
     width: 100%;
@@ -318,6 +318,14 @@ footer {
     touch-action: pan-y; /* Permite deslizar horizontalmente en móviles sin bloquear el scroll vertical */
 }
 
+.p-carousel {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    background-color: #e2e8f0;
+    touch-action: pan-y; /* Permite deslizar horizontalmente en móviles sin bloquear el scroll vertical */
+}
 .carousel-images {
     position: relative;
     width: 100%;
@@ -371,6 +379,11 @@ footer {
 
 /* Mostrar flechas al pasar el mouse en PC */
 .product-carousel:hover .carousel-btn {
+    opacity: 1;
+}
+
+/* flechas en productos */
+.p-carousel:hover .carousel-btn {
     opacity: 1;
 }
 
